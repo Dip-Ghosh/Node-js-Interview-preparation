@@ -5,5 +5,9 @@ const fs = require('fs');
 //     else console.log(data);
 // })
 
-let existFlag = fs.existsSync(process.argv[1]);
-console.log(existFlag);
+// let existFlag = fs.existsSync(process.argv[1]);
+// console.log(existFlag);
+
+fs.readFile('text.txt', (error, data) => {
+    console.log(data.toString());
+})
