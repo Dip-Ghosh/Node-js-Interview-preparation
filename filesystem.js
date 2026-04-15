@@ -8,6 +8,12 @@ const fs = require('fs');
 // let existFlag = fs.existsSync(process.argv[1]);
 // console.log(existFlag);
 
-fs.readFile('text.txt', (error, data) => {
-    console.log(data.toString());
+// fs.readFile('text.txt', (error, data) => {
+//     console.log(data.toString());
+// })
+
+fs.writeFile('text.txt', 'New content 1', (err) => {
+    if (err) console.log(err);
+
+    else console.log("File Written successfully");
 })
