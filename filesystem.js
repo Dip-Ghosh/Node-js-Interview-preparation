@@ -1,0 +1,9 @@
+const fs = require('fs');
+
+// fs.stat('./node_modules', (error, data) => {
+//     if (error) console.log(error);
+//     else console.log(data);
+// })
+
+let existFlag = fs.existsSync(process.argv[1]);
+console.log(existFlag);
